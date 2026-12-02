@@ -91,6 +91,13 @@
                             </div>
 
                             <div class="document-card">
+                                <div class="document-title">Hospital Orders</div>
+                                <a href="#" class="document-link"  onclick="openHospitalOrder(event)"  >
+                                    View Datas <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </div>
+
+                            <div class="document-card">
                                 <div class="document-title">Anti Ragging</div>
                                 <a href="assets/pdf/NMC Data/ANTI-RAGGING-COMMITTEE.pdf" class="document-link"   >
                                     View PDF <i class="fa fa-arrow-right"></i>
@@ -649,6 +656,7 @@
             </div>
         </div>
     </div>
+
     <div id="census" class="nmc-modal">
         <div class="nmc-modal-content">
             <span class="nmc-close-btn" onclick="closeCensus()">&times;</span>
@@ -800,6 +808,39 @@
             </div>
         </div>
     </div>
+
+
+    <div id="order" class="nmc-modal">
+        <div class="nmc-modal-content">
+            <span class="nmc-close-btn" onclick="closeCensus()">&times;</span>
+            <h2>Hospital Orders</h2>
+            <br>
+            <div id="ug-curriculum" class="content-panel nmc active">
+                <div class="document-grid" id="ug-curriculum-grid">
+                    <a href="assets/pdf/NMC Data/hospital_order/camp.pdf" target="_blank">
+                        <div class="document-card">
+                            <div class="document-title">
+                               For Camps Dec-2026
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script>
+        function openHospitalOrder(event) {
+            event.preventDefault();
+            document.getElementById("order").style.display = "flex";
+        }
+
+        function closeHospitalOrder() {
+            document.getElementById("order").style.display = "none";
+        }
+
+    </script>
 
     <footer id="footer"></footer>
     <script src="./assets/js/Dom.js"></script>
