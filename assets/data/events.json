@@ -977,6 +977,146 @@
         "status": "latest",
         "featured": true,
         "images": ["assets/images/events/100.png"]
+      },
+      {
+          "id":  "edayathumangalam-lalgudi-dbcs-general-medical-camp",
+          "title":  "DBCS \u0026 General Medical Camp",
+          "date":  "2026-11-03",
+          "dateLabel":  "03 Nov 2026",
+          "venue":  "Edayathumangalam - Lalgudi",
+          "description":  "DBCS \u0026 General Medical Camp conducted at Edayathumangalam - Lalgudi.",
+          "beneficiaries":  "65",
+          "status":  "latest",
+          "featured":  true,
+          "images":  [
+                         "assets/images/events/101.png"
+                     ]
+      },
+      {
+          "id":  "kovandakuruchi-pullambadi-dbcs-general-medical-camp",
+          "title":  "DBCS \u0026 General Medical Camp",
+          "date":  "2026-11-12",
+          "dateLabel":  "12 Nov 2026",
+          "venue":  "Kovandakuruchi - Pullambadi",
+          "description":  "DBCS \u0026 General Medical Camp conducted at Kovandakuruchi - Pullambadi.",
+          "beneficiaries":  "82",
+          "status":  "latest",
+          "featured":  true,
+          "images":  [
+                         "assets/images/events/102.png"
+                     ]
+      },
+      {
+          "id":  "sundakudi-ariyalaur-dbcs-general-medical-camp",
+          "title":  "DBCS \u0026 General Medical Camp",
+          "date":  "2026-11-17",
+          "dateLabel":  "17 Nov 2026",
+          "venue":  "Sundakudi - Ariyalaur",
+          "description":  "DBCS \u0026 General Medical Camp conducted at Sundakudi - Ariyalaur.",
+          "beneficiaries":  "51",
+          "status":  "latest",
+          "featured":  true,
+          "images":  [
+                         "assets/images/events/103.png"
+                     ]
+      },
+      {
+          "id":  "sirukalapur-pullambadi-dbcs-general-medical-camp",
+          "title":  "DBCS \u0026 General Medical Camp",
+          "date":  "2026-11-19",
+          "dateLabel":  "19 Nov 2026",
+          "venue":  "Sirukalapur - Pullambadi",
+          "description":  "DBCS \u0026 General Medical Camp conducted at Sirukalapur - Pullambadi.",
+          "beneficiaries":  "67",
+          "status":  "latest",
+          "featured":  true,
+          "images":  [
+                         "assets/images/events/104.png"
+                     ]
+      },
+      {
+          "id":  "kavanur-ariyalaur-dbcs-general-medical-camp",
+          "title":  "DBCS \u0026 General Medical Camp",
+          "date":  "2026-11-24",
+          "dateLabel":  "24 Nov 2026",
+          "venue":  "Kavanur - Ariyalaur",
+          "description":  "DBCS \u0026 General Medical Camp conducted at Kavanur - Ariyalaur.",
+          "beneficiaries":  "57",
+          "status":  "latest",
+          "featured":  true,
+          "images":  [
+                         "assets/images/events/105.png"
+                     ]
+      },
+      {
+          "id":  "kattur-village-panchayat-office-trichy-general-medical-camp",
+          "title":  "General Medical Camp",
+          "date":  "2026-11-25",
+          "dateLabel":  "25 Nov 2026",
+          "venue":  "Kattur Village, Panchayat Office - Trichy",
+          "description":  "General Medical Camp conducted at Kattur Village, Panchayat Office - Trichy.",
+          "beneficiaries":  "75",
+          "status":  "latest",
+          "featured":  true,
+          "images":  [
+                         "assets/images/events/106.png"
+                     ]
+      },
+      {
+          "id":  "st-john-vestry-school-trichy-thulir-school-health-connect-programme",
+          "title":  "Thulir Trichy SRM School Health Connect Programme",
+          "date":  "2026-11-25",
+          "dateLabel":  "25 Nov 2026",
+          "venue":  "St. John Vestry School - Trichy",
+          "description":  "Thulir Trichy SRM School Health Connect Programme conducted at St. John Vestry School - Trichy.",
+          "beneficiaries":  "106",
+          "status":  "latest",
+          "featured":  true,
+          "images":  [
+                         "assets/images/events/107.png"
+                     ]
+      },
+      {
+          "id":  "malvaikannanur-dbcs-general-medical-camp",
+          "title":  "DBCS \u0026 General Medical Camp",
+          "date":  "2026-11-26",
+          "dateLabel":  "26 Nov 2026",
+          "venue":  "Malvaikannanur",
+          "description":  "DBCS \u0026 General Medical Camp conducted at Malvaikannanur.",
+          "beneficiaries":  "74",
+          "status":  "latest",
+          "featured":  true,
+          "images":  [
+                         "assets/images/events/108.png"
+                     ]
+      },
+      {
+          "id":  "government-girls-higher-secondary-school-puthur-ophthalmology-screening-camp",
+          "title":  "Ophthalmology Screening Camp",
+          "date":  "2026-11-27",
+          "dateLabel":  "27 Nov 2026",
+          "venue":  "Government Girls Higher Secondary School - Puthur, Trichirappalli",
+          "description":  "Ophthalmology Screening Camp conducted at Government Girls Higher Secondary School - Puthur, Trichirappalli.",
+          "beneficiaries":  "99",
+          "status":  "latest",
+          "featured":  true,
+          "images":  [
+                         "assets/images/events/109.png"
+                     ]
+      },
+      {
+          "id":  "nagar-trichy-general-medical-camp-nov-2026",
+          "title":  "General Medical Camp",
+          "date":  "2026-11-28",
+          "dateLabel":  "28 Nov 2026",
+          "venue":  "Nagar, Trichy",
+          "description":  "General Medical Camp conducted at Nagar, Trichy.",
+          "beneficiaries":  "92",
+          "status":  "latest",
+          "featured":  true,
+          "images":  [
+                         "assets/images/events/110.png"
+                     ]
       }
-  ] 
+  ]
 }
