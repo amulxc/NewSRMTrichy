@@ -111,8 +111,66 @@
         }
     };
 
+    const renderDirectory = events => {
+        const grid = document.querySelector('#events-grid');
+        if (!grid) return;
+        const search = document.querySelector('#event-search');
+        const year = document.querySelector('#event-year');
+        const pagination = document.querySelector('#events-pagination');
+        const results = document.querySelector('#events-results');
+        const pageSize = 12;
+        let page = 1;
+
+        const update = () => {
+            const query = search.value.trim().toLowerCase();
+            const filtered = events.filter(event =>
+                (!year.value || event.date.startsWith(year.value)) &&
+                `${event.title} ${event.venue} ${event.description} ${event.dateLabel}`.toLowerCase().includes(query)
+            );
+            const pages = Math.ceil(filtered.length / pageSize);
+            const start = (page - 1) * pageSize;
+            grid.innerHTML = filtered.slice(start, start + pageSize).map(event => `
+                <a class="directory-event" href="event.html?id=${encodeURIComponent(event.id)}">
+                    <img src="${escapeHtml(event.images[0])}" alt="${escapeHtml(event.title)}" loading="lazy">
+                    <div class="directory-event-copy">
+                        <time datetime="${escapeHtml(event.date)}">${escapeHtml(event.dateLabel)}</time>
+                        <h3>${escapeHtml(event.title)}</h3>
+                        <p><i class="fas fa-location-dot" aria-hidden="true"></i>${escapeHtml(event.venue)}</p>
+                        <span class="directory-event-more">View Event <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                    </div>
+                </a>`).join('') || '<p class="events-empty">No events found. Try another keyword or year.</p>';
+            grid.setAttribute('aria-busy', 'false');
+            results.textContent = filtered.length
+                ? `Showing ${start + 1}–${Math.min(start + pageSize, filtered.length)} of ${filtered.length} events`
+                : 'No matching events';
+            const visiblePages = [...new Set([1, 2, page - 1, page, page + 1, pages - 1, pages])]
+                .filter(number => number >= 1 && number <= pages)
+                .sort((a, b) => a - b);
+            const pageButtons = visiblePages.map((number, index) => {
+                const gap = index > 0 && number - visiblePages[index - 1] > 1
+                    ? '<span class="events-pagination-gap" aria-hidden="true">&hellip;</span>' : '';
+                return `${gap}<button type="button" data-page="${number}" aria-label="Page ${number}" ${page === number ? 'aria-current="page"' : ''}>${number}</button>`;
+            }).join('');
+            pagination.innerHTML = pages > 1 ? `
+                <button type="button" data-page="${page - 1}" ${page === 1 ? 'disabled' : ''} aria-label="Previous page"><i class="fas fa-chevron-left" aria-hidden="true"></i></button>
+                ${pageButtons}
+                <button type="button" data-page="${page + 1}" ${page === pages ? 'disabled' : ''} aria-label="Next page"><i class="fas fa-chevron-right" aria-hidden="true"></i></button>` : '';
+        };
+        search.addEventListener('input', () => { page = 1; update(); });
+        year.addEventListener('change', () => { page = 1; update(); });
+        pagination.addEventListener('click', e => {
+            const button = e.target.closest('button[data-page]');
+            if (!button || button.disabled) return;
+            page = Number(button.dataset.page);
+            update();
+            grid.scrollIntoView({ block: 'start' });
+            grid.querySelector('a')?.focus({ preventScroll: true });
+        });
+        update();
+    };
+
     const eventSelectors = [
-        '.events-slider',
+        '.events > .events-slider',
         '.news-swiper',
         '.newsletter-swiper'
     ];
@@ -126,11 +184,16 @@
     });
 
     fetch(dataUrl)
-        .then(response => response.json())
+        .then(response => {
+            if (!response.ok) throw new Error(`Events request failed: ${response.status}`);
+            return response.json();
+        })
         .then(({ events }) => {
+            events.sort((a, b) => b.date.localeCompare(a.date));
+            renderDirectory(events);
             render(
-                '.events-slider',
-                events.filter(event => event.featured),
+                '.events > .events-slider',
+                events.filter(event => event.status === 'latest').slice(0, 6),
                 false
             );
 
@@ -162,5 +225,13 @@
 
             document.dispatchEvent(new CustomEvent('events:loaded'));
         })
-        .catch(error => console.error('Unable to load events:', error));
+        .catch(error => {
+            console.error('Unable to load events:', error);
+            const grid = document.querySelector('#events-grid');
+            if (grid) {
+                grid.setAttribute('aria-busy', 'false');
+                grid.innerHTML = '<p class="events-empty">Unable to load events. Please refresh the page to try again.</p>';
+                document.querySelector('#events-results').textContent = 'Events unavailable';
+            }
+        });
 })();

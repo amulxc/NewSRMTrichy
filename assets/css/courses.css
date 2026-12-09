@@ -459,7 +459,7 @@ a{
         /* Document Cards */
         .document-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
             gap: var(--spacing-xl);
         }
 
@@ -564,11 +564,11 @@ a{
             text-decoration: none;
             font-weight: 500;
         }
-        .nmc-modal  .document-grid {
+        .nmc-modal .document-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
             gap: var(--spacing-md);
         }
+        
         .nmc-modal .document-card {
             background: linear-gradient(135deg, #17be17 0%, #168001 100%);
             border: 2px solid var(--color-background-light);
@@ -782,5 +782,5 @@ a{
             box-shadow: var(--shadow-button);
             animation: slideInLeft var(--transition-slow) ease-out 0.6s both;
         }
-
-       
+        
+        

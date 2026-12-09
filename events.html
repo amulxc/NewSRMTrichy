@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>News & Events - Trichy SRM Medical College</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="stylesheet" href="./assets/css/Header.css">
+    <link rel="stylesheet" href="./assets/css/CursorAnimation.css">
+    <link rel="stylesheet" href="./assets/css/events.css">
+    <link rel="icon" href="assets/images/fav.png" type="image/png">
+</head>
+<body>
+    <div id="topbar"></div><div id="quick-access"></div><nav id="header"></nav>
+    <div id="floatBtn" class="floating-social-btn"></div><div id="emergencyBox1" class="floating-social-btn-emg"></div>
+    <section class="breadcrum">
+        <h1>News & Events</h1>
+        <div class="subtitle"><a href="index.html">Home</a><div class="round"></div><a href="media.html">Media & Outreach</a><div class="round"></div><span class="active">News & Events</span></div>
+    </section>
+    <main class="events-directory">
+        <form class="events-toolbar" role="search" onsubmit="return false">
+            <div class="events-search">
+                <label for="event-search">Search events</label>
+                <div class="events-search-field"><i class="fas fa-search" aria-hidden="true"></i><input id="event-search" type="search" placeholder="Search by event, venue or keyword" aria-controls="events-grid"></div>
+            </div>
+            <div class="events-year"><label for="event-year">Filter by year</label><select id="event-year" aria-controls="events-grid"><option value="">All years</option><option value="2026">2026</option><option value="2027">2027</option></select></div>
+        </form>
+        <div class="events-directory-heading"><h2>All Events</h2><p id="events-results" role="status" aria-live="polite">Loading events…</p></div>
+        <div id="events-grid" class="events-grid" aria-busy="true"></div>
+        <nav id="events-pagination" class="events-pagination" aria-label="Events pages"></nav>
+        <noscript>Please enable JavaScript to browse events.</noscript>
+    </main>
+    <footer id="footer"></footer>
+    <script src="./assets/js/Dom.js"></script>
+    <script src="./assets/js/events.js"></script>
+</body>
+</html>

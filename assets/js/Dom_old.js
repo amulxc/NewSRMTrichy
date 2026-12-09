@@ -184,7 +184,7 @@
                     <li><a href="./aboutus.html">About Us</a></li>
                     <li><a href="./pre-clinical.html">Departments</a></li>
                     <li><a href="./research.html">Research</a></li>
-                    <li><a href="./media.html">News & Events</a></li>
+                    <li><a href="./events.html">News & Events</a></li>
                 </ul>
             </div>
             <div class="footer-section">
@@ -426,7 +426,7 @@ const pages = [
       { title: 'Blood Bank', path: 'Hospital > Blood Bank', url: './bloodbank.html' },
       { title: 'Research & Innovation', path: 'Research', url: 'research.html' },
       { title: 'Media & OutReach', path: 'Media', url: './media.html' },
-      { title: 'News & Events', path: 'Media > News & Events', url: './media.html#news' },
+      { title: 'News & Events', path: 'Media > News & Events', url: './events.html' },
       { title: 'Gallery', path: 'Media > Gallery', url: './media.html#gallery' },
       { title: 'Video Gallery', path: 'Media > Video Gallery', url: './videogallery.html' },
       { title: 'NMC Guidelines', path: 'NMC', url: './nmc.html' },

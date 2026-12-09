@@ -126,7 +126,7 @@
               <li class="has-submenu" data-submenu="media">
                 <a href="./media.html">Media & Outreach <span class="arrow submenu-trigger">&#9654;</span></a>
                 <ul class="sub-dropdown">
-                  <li><a href="./media.html#news">News & Events</a></li>
+                  <li><a href="./events.html">News & Events</a></li>
                   <li><a href="./media.html#gallery">Gallery</a></li>
                 </ul>
               </li>
@@ -297,7 +297,7 @@
                     <li><a href="./aboutus.html">About Us</a></li>
                     <li><a href="./academic_department.html">Departments</a></li>
                     <li><a href="./research.html">Research</a></li>
-                    <li><a href="./media.html">News & Events</a></li>
+                    <li><a href="./events.html">News & Events</a></li>
                     <li><a href="./career.html">Career</a></li>
                 </ul>
             </div>
@@ -540,7 +540,7 @@ const pages = [
       { title: 'Medical Education Unit', path: 'Academics > MEU', url: './meuandcc.html' },
       { title: 'Academic Departments', path: 'Academics > Departments', url: './academic_department.html' },
       { title: 'Academic Media & Outreach', path: 'Academics > Media', url: './media.html' },
-      { title: 'Academic News & Events', path: 'Academics > News & Events', url: './media.html#news' },
+      { title: 'Academic News & Events', path: 'Academics > News & Events', url: './events.html' },
       { title: 'Academic Gallery', path: 'Academics > Gallery', url: './media.html#gallery' },
       { title: 'Academic Video Gallery', path: 'Academics > Video Gallery', url: './videogallery.html' },
 

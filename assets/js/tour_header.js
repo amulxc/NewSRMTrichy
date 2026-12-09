@@ -146,9 +146,9 @@ const header = `<div class="nav-container">
           <li class="has-dropdown" data-dropdown="media">
             <a href="./media.html">Media & OutReach <span class="arrow dropdown-trigger">&#9654;</span></a>
             <ul class="dropdown">
-              <li><a href="./media.html#news">News & Events</a></li>
+              <li><a href="./events.html">News & Events</a></li>
               <li><a href="./media.html#social">Social Media Feed</a></li>
-              <li><a href="./media.html#newsletter">Newsletter</a></li>
+              <li><a href="./events.htmlletter">Newsletter</a></li>
               <li><a href="./media.html#gallery">Gallery</a></li>
               <li><a href="./media.html#press">Press Releases</a></li>
               <li><a href="./videogallery.html">Video Gallery</a></li>
@@ -230,7 +230,7 @@ const pages = [
   { title: 'Blood Bank', path: 'Hospital > Blood Bank', url: './bloodbank.html' },
   { title: 'Research & Innovation', path: 'Research', url: 'research.html' },
   { title: 'Media & OutReach', path: 'Media', url: './media.html' },
-  { title: 'News & Events', path: 'Media > News & Events', url: './media.html#news' },
+  { title: 'News & Events', path: 'Media > News & Events', url: './events.html' },
   { title: 'Gallery', path: 'Media > Gallery', url: './media.html#gallery' },
   { title: 'Video Gallery', path: 'Media > Video Gallery', url: './videogallery.html' },
   { title: 'NMC Guidelines', path: 'NMC', url: '#' }
