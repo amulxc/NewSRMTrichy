@@ -91,11 +91,20 @@
                             </div>
 
                             <div class="document-card">
+                                <div class="document-title">Hospital Circular</div>
+                                <a href="#" class="document-link"  onclick="openCircular(event)"  >
+                                    View Datas <i class="fa fa-arrow-right"></i>
+                                </a>
+                            </div>
+
+                            <div class="document-card">
                                 <div class="document-title">Hospital Orders</div>
                                 <a href="#" class="document-link"  onclick="openHospitalOrder(event)"  >
                                     View Datas <i class="fa fa-arrow-right"></i>
                                 </a>
                             </div>
+
+                            
 
                             <div class="document-card">
                                 <div class="document-title">Anti Ragging</div>
@@ -818,6 +827,22 @@
             <div id="ug-curriculum" class="content-panel nmc active hospital_order">
                 <div class="document-grid" id="ug-curriculum-grid">
                     
+                    <a href="assets/pdf/NMC Data/hospital_order/free_dental_camp_29122026.pdf" target="_blank">
+                        <div class="document-card">
+                            <div class="document-title">
+                               Free Dental Camp - 29.12.2026
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="assets/pdf/NMC Data/hospital_order/22-23_general_medical_camp.pdf" target="_blank">
+                        <div class="document-card">
+                            <div class="document-title">
+                               Dec-22,23 Camp in Camfil India Private Limited
+                            </div>
+                        </div>
+                    </a>
+
                     <a href="assets/pdf/NMC Data/hospital_order/general-medical-camp-18122026.pdf" target="_blank">
                         <div class="document-card">
                             <div class="document-title">
@@ -888,6 +913,26 @@
     </div>
 
 
+    <div id="circular" class="nmc-modal">
+        <div class="nmc-modal-content">
+            <span class="nmc-close-btn" onclick="closeCircular()">&times;</span>
+            <h2>Hospital Circular</h2>
+            <br>
+            <div id="ug-curriculum" class="content-panel nmc active hospital_order">
+                <div class="document-grid" id="ug-curriculum-grid">
+                   <a href="assets/pdf/NMC Data/circular/ACME.pdf" target="_blank">
+                        <div class="document-card">
+                            <div class="document-title">
+                                8th Advance Course in Medical Education (ACME)
+                            </div>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
     <script>
         function openHospitalOrder(event) {
             event.preventDefault();
@@ -897,6 +942,17 @@
         function closeHospitalOrder() {
             document.getElementById("order").style.display = "none";
         }
+
+        function openCircular(event) {
+            event.preventDefault();
+            document.getElementById("circular").style.display = "flex";
+        }
+
+        function closeCircular() {
+            document.getElementById("circular").style.display = "none";
+        }
+
+
 
     </script>
 
